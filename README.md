@@ -1,20 +1,44 @@
-# 👋 Welcome to My GitHub Profile
+<h1 align="center">Hi 👋, I'm Salman Aljalal</h1>
+<h3 align="center">AI Student | Machine Learning Enthusiast 🤖</h3>
 
-Hello and welcome!
+---
 
-I’m an Artificial Intelligence student passionate about building smart solutions and exploring modern technologies. This space showcases my projects, experiments, and continuous learning journey in AI, software development, and beyond.
+## 🚀 About Me
 
-💡 **What you’ll find here:**
+* 🎓 I’m an **Artificial Intelligence Student**
+* 🤖 Passionate about **Machine Learning & Data Science**
+* 📚 Currently learning **Deep Learning & AI Systems**
+* 💡 Interested in solving real-world problems using AI
+* 🌱 Always learning and improving
 
-* AI & Machine Learning projects
-* Problem-solving and algorithm implementations
-* Practical applications and experiments
-* Clean, well-documented code
+---
 
-🚀 **My goal:**
-To grow as a developer, contribute to meaningful projects, and collaborate with individuals and companies that value innovation and creativity.
+## 🛠️ Tech Stack
 
-🤝 **Open to opportunities:**
-I’m always interested in internships, collaborations, and real-world projects.
+* 💻 Languages: Python, Java, C++, SQL
+* 🧠 AI/ML: Scikit-learn, TensorFlow (beginner)
+* 🌐 Web: HTML, CSS, JavaScript
+* 🗄️ Databases: MySQL (SQL)
+* ⚙️ Tools: Git, GitHub, VS Code
 
-Thank you for visiting my profile!
+---
+
+## 📊 GitHub Stats
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=radical" />
+</p>
+
+---
+
+## 📫 Contact Me
+
+* 📧 Email: [your-email@example.com](mailto:your-email@example.com)
+* 💼 LinkedIn: your-linkedin-link
+* 🐙 GitHub: https://github.com/YOUR_USERNAME
+
+---
+
+## ✨ Quote
+
+> “Building the future with AI, one model at a time.”
